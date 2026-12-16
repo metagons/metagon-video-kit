@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "deny": ["Bash(git push:*)", "Bash(git commit:*)", "Bash(git add:*)", "Bash(rm:*)"]
+  }
+}

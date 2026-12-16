@@ -1,0 +1,17 @@
+{
+ "source": "graded/a.mp4",
+ "inserts_dir": "",
+ "style_file": "styles.json",
+ "style": "clean",
+ "frame": {
+  "w": 1080,
+  "h": 1920
+ },
+ "safe": {
+  "top": 270,
+  "bottom": 1420,
+  "left": 95,
+  "right": 985
+ },
+ "lufs": -14
+}

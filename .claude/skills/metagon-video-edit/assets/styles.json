@@ -1,0 +1,5 @@
+{
+ "plate": {"font": "Inter-Medium.ttf", "size": 76, "plate": [0, 0, 0, 170], "note": "One white word on a dark box."},
+ "clean": {"font": "Inter-Medium.ttf", "size": 84, "note": "Standard: one white word with a soft shadow, no box."},
+ "lines": {"font": "Inter-Medium.ttf", "size": 60, "plate": [0, 0, 0, 170], "phrase": 5, "ghost_rgb": [150, 150, 150], "note": "Up to five words on one box, spoken words light up."}
+}
